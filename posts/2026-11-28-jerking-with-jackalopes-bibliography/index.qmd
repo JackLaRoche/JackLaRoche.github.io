@@ -1,5 +1,5 @@
 ---
-title: "Fearsome Critter - The Jackalope Bibliography"
+title: "Jerking with Jackalopes Bibliography"
 description: "Bibliography for Premium Episode 364 - Jerking with Jackalopes"
 author: "Jack LaRoche"
 date: "2026-11-28"
